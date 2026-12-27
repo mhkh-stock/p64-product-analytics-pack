@@ -1,0 +1,7 @@
+stage,users,pct_of_signups,conversion_from_previous_pct,drop_off_from_previous
+signup,2536,100.0,100.0,0
+profile_completed,2134,84.15,84.15,402
+workspace_created,1662,65.54,77.88,472
+first_task_created,1365,53.82,82.13,297
+teammate_invited,622,24.53,45.57,743
+subscribed,187,7.37,30.06,435

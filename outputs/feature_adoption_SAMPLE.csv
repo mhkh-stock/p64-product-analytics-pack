@@ -1,0 +1,7 @@
+feature,activated_users,adopters,adoption_pct_of_activated,repeat_users_3plus_days,repeat_pct_of_adopters,median_uses_per_adopter,total_uses_all_users
+tasks,1676,1336,79.71,915,68.49,6.0,22834
+calendar,1676,1215,72.49,709,58.35,4.0,12096
+mobile_sync,1676,1206,71.96,706,58.54,4.0,12003
+automations,1676,1102,65.75,552,50.09,3.0,8061
+reports,1676,1047,62.47,505,48.23,3.0,6695
+integrations,1676,973,58.05,393,40.39,2.0,5337

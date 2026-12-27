@@ -1,0 +1,12 @@
+check,severity,rows_checked,rows_failed,expected_planted,status,action
+quarantine:missing_user_id,quarantine,104590,45,45,PASS,"row quarantined, excluded from every metric"
+quarantine:duplicate_event_id,quarantine,104590,120,120,PASS,"row quarantined, excluded from every metric"
+quarantine:future_event_time,quarantine,104590,30,30,PASS,"row quarantined, excluded from every metric"
+quarantine:invalid_event_or_feature,quarantine,104590,20,20,PASS,"row quarantined, excluded from every metric"
+quarantine:event_before_signup,quarantine,104590,25,25,PASS,"row quarantined, excluded from every metric"
+late_or_out_of_order_ingestion_gt_48h,info,104350,2009,,INFO,kept; reordered by event_time_utc
+clean_signup_events_equal_users,integrity,104350,0,0,PASS,pipeline must not publish if FAIL
+clean_event_ids_unique,integrity,104350,0,0,PASS,pipeline must not publish if FAIL
+clean_user_ids_all_present,integrity,104350,0,0,PASS,pipeline must not publish if FAIL
+clean_no_future_events,integrity,104350,0,0,PASS,pipeline must not publish if FAIL
+raw_equals_clean_plus_quarantine,integrity,104350,0,0,PASS,pipeline must not publish if FAIL

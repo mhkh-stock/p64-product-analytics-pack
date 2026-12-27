@@ -1,0 +1,6 @@
+defect,planted_rows
+duplicate_event_id,120
+missing_user_id,45
+future_event_time,30
+invalid_feature,20
+event_before_signup,25
